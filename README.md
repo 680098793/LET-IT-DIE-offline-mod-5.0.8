@@ -1,5 +1,7 @@
 # LET IT DIE Offline Mod Menu — 5.0.8 community fork
 
+> **中文文档：** [README.zh-CN.md](README.zh-CN.md)（完整中文说明、安装步骤与致谢）
+
 An in-game mod menu for the **offline / single-player edition of LET IT DIE** (Windows x64, Direct3D 9).
 It is a `dinput8.dll` proxy that draws a Dear ImGui overlay inside the game.
 
