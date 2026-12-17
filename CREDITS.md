@@ -1,5 +1,12 @@
 # Credits and attribution
 
+## 中文致谢
+
+本仓库基于 **allenmonkey970** 的原始项目
+[LET IT DIE cheat menu (offline)](https://github.com/allenmonkey970/Let_it_die_cheat_menu)（GPL-3.0）。
+感谢原作者提供原始模组、钩子/菜单设计和存档助手基础。本分支只是在其基础上做了 5.0.8 适配、功能补充和性能清理；
+分支特有的问题请不要反馈给原作者。完整中文说明见 [README.zh-CN.md](README.zh-CN.md)。
+
 ## Original project
 
 This repository is a modified community fork of:
