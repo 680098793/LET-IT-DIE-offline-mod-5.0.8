@@ -1,0 +1,38 @@
+# Build output / binaries
+build/
+dist/
+release/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.dll
+*.exe
+*.o
+
+# Runtime files and user configuration (never publish personal data)
+lid_mod/
+rpc/
+logs/
+*.log
+*.sav
+*.pre-*
+settings.ini
+
+# Extracted game assets are generated locally; never redistribute them.
+assets/*
+!assets/README.txt
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local notes / developer backups
+MODLOG.md
+*.bak
+*.bak*
+*.exp_*
+*.cand
+*.orig
+media/*.mp4
